@@ -1,0 +1,2 @@
+# SELF6BOT
+walo
