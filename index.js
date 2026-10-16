@@ -1,3 +1,8 @@
+// Fix l Node 18: undici kay7tej global `File` li kayn ghir f Node 20+
+if (typeof globalThis.File === 'undefined') {
+  globalThis.File = require('node:buffer').File;
+}
+
 require('dotenv').config();
 const { Client } = require('discord.js-selfbot-v13');
 const {
